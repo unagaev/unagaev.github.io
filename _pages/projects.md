@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Geospatial AI, Earth observation and GIS projects, personal and professional.
 nav: true
-nav_order: 3
-display_categories: [work, fun]
+nav_order: 1
+display_categories: [personal, professional]
 horizontal: false
 ---
 
