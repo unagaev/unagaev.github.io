@@ -7,7 +7,6 @@ github_username: unagaev # your GitHub user name
 # orcid_id: 0000-0000-0000-0000 # your ORCID iD (add it here to show the ORCID icon)
 # scholar_userid: # your Google Scholar ID
 # researchgate_profile: # your ResearchGate profile
-cv_pdf: /assets/rendercv/rendercv_output/Aleksei_Unagaev_CV.pdf # path to your CV PDF file
 custom_social:
   logo: https://dataplaneta.com/favicon.ico
   title: Data Planeta
