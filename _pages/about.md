@@ -37,9 +37,13 @@ databases from UAV and LiDAR data, and batch geocoding of US healthcare data. I 
 St. Petersburg State University, where my research assessed the natural resource potential of territories, including
 solar, wind and hydro energy.
 
-**What I work with:** Python (GDAL, Rasterio, GeoPandas, Xarray), PyTorch and scikit-learn, PostgreSQL/PostGIS, QGIS and
-ArcGIS, STAC, Sentinel-1/2, Landsat, PlanetScope, WorldView, LiDAR and UAV data, and AWS. Lately I build LLM-orchestrated
-workflows (RAG, agents, tool calling) for geospatial data.
+**What I work with:** 
+-Python (GDAL, Rasterio, GeoPandas, Xarray)
+- PyTorch and scikit-learn
+- QGIS, ArcGIS and PostgreSQL/PostGIS
+- STAC,
+- Sentinel-1/2, Landsat, PlanetScope, WorldView, LiDAR and UAV data, and AWS.
+- LLM-orchestrated workflows (RAG, agents, tool calling) for geospatial data.
 
 **Right now** I'm developing [Data Planeta](https://dataplaneta.com/about), a geospatial data discovery platform, along with
 open research projects such as [LAVEO](/projects/laveo/) for lavender field mapping from Sentinel-2 imagery.
