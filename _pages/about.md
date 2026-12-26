@@ -27,7 +27,7 @@ latest_posts:
 I'm a geospatial AI and data engineer with more than 15 years of experience turning satellite, field and GIS data into
 maps, models and data products for agriculture, the environment and infrastructure.
 
-From 2019 to 2026 I worked at [Deep Planet](https://www.deepplanet.ai/), first as GIS Consultant and then as **Head of
+Since March 2026 I have been working as an independent researcher on my own geospatial AI projects. From 2019 to 2026 I worked at [Deep Planet](https://www.deepplanet.ai/), first as GIS Consultant and then as **Head of
 Geospatial Information Science**. I led the team that built _Vineyard Scan_, ML-based vineyard mapping across Australia,
 the USA and France, and worked on soil organic carbon and nutrient modelling, rangeland and biodiversity monitoring in
 Kenya, frankincense tree mapping in Somalia, and the cloud data infrastructure (AWS S3, GeoServer) behind these products.

@@ -14,6 +14,16 @@ cv:
 
   sections:
     Experience:
+      - company: Independent research
+        position: Individual Researcher
+        location: London, UK
+        start_date: 2026-03
+        end_date: present
+        highlights:
+          - "SARMA AI: geospatial environmental intelligence assistant combining RAG, AI agents and spatial analytics."
+          - "LAVEO: deep learning mapping of lavender fields from Sentinel-2 imagery in Bulgaria and France."
+          - "Data Planeta: geospatial data discovery platform aggregating open and proprietary geodata."
+
       - company: Deep Planet Ltd
         position: Head of Geospatial Information Science
         location: London, UK
