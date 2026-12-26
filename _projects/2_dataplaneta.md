@@ -2,6 +2,7 @@
 layout: page
 title: Data Planeta
 description: Geospatial data discovery platform for open and proprietary geodata
+img: assets/img/projects/DataPlaneta.png
 importance: 2
 category: personal
 ---
