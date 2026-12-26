@@ -1,3 +1,4 @@
+###
 ---
 layout: page
 title: Rangeland & ecosystem monitoring
@@ -14,3 +15,4 @@ Remote sensing and ML workflows for monitoring ecosystems and protected areas:
 - **Somalia:** frankincense tree mapping and forest cover change monitoring between 2020 and 2025.
 - **National Trust, UK:** land cover and biodiversity parameters for near real-time analysis of protected areas.
 - Evaluation of a geospatial foundation model for rangeland biomonitoring.
+###
