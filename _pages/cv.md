@@ -5,7 +5,7 @@ title: CV
 nav: true
 nav_order: 4
 cv_format: rendercv # options: rendercv, jsonresume
-description: Senior Geospatial Data & AI Engineer with 15+ years in GIS, remote sensing and geospatial machine learning.
+description: Senior Geospatial Data & AI Engineer with 20 years in GIS, Remote Sensing and Geospatial Machine Learning.
 toc:
   sidebar: left
 ---
