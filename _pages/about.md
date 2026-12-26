@@ -1,6 +1,6 @@
 ---
-layout: about
-title: about
+layout: About
+title: About
 permalink: /
 subtitle: Senior Geospatial Data &amp; AI Engineer, PhD in Geography. London, UK.
 
@@ -38,7 +38,7 @@ St. Petersburg State University, where my research assessed the natural resource
 solar, wind and hydro energy.
 
 **What I work with:** 
--Python (GDAL, Rasterio, GeoPandas, Xarray)
+- Python (GDAL, Rasterio, GeoPandas, Xarray)
 - PyTorch and scikit-learn
 - QGIS, ArcGIS and PostgreSQL/PostGIS
 - STAC,
