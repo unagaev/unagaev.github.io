@@ -152,7 +152,7 @@ cv:
         issuer: St. Petersburg, Russia
         icon: fa-solid fa-certificate
 
-    Volunteer:
+    Membership:
       - company: Russian Geographical Society
         position: Ordinary member
         start_date: 2010-01-01
