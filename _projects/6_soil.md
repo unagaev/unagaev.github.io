@@ -1,3 +1,4 @@
+###
 ---
 layout: page
 title: Soil carbon & nutrient mapping
@@ -16,3 +17,4 @@ Integrated satellite imagery with in-situ soil samples to model **soil organic c
   Queensland, Australia.
 - Co-developed a fertiliser recommendation tool combining nutrient predictions, field history and AHDB guidance.
 - Supported ESA grant work: SoilSignal (soil nutrient monitoring) and Phi-Lab UK (soil carbon foundation model).
+###
