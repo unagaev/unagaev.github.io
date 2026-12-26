@@ -1,6 +1,6 @@
 ---
-layout: About
-title: About
+layout: about
+title: about
 permalink: /
 subtitle: Senior Geospatial Data &amp; AI Engineer, PhD in Geography. London, UK.
 
