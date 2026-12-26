@@ -1,3 +1,4 @@
+###
 ---
 layout: page
 title: Desertification monitoring
@@ -14,3 +15,4 @@ arid zone using multi-temporal satellite imagery.
 The work resulted in an atlas-monograph on desertification dynamics and several papers on reed marsh dynamics and
 regional desertification features. At the A.P. Karpinsky Russian Geological Institute I also produced 100+ DEMs and
 terrain models, including a digital terrain map of Antarctica and Russian Arctic shelf topography.
+###
