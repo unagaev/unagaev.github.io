@@ -1,3 +1,4 @@
+###
 ---
 layout: page
 title: Vineyard Scan
@@ -16,3 +17,4 @@ forecast production volumes and analyse supply chains.
 - Developed a method for mapping **individual grapevines** from high-resolution satellite imagery, with vine health
   estimates and detection of damaged and missing vines, reaching **95% accuracy** for most blocks mapped.
 - Research on multi-year vineyard detection from Sentinel-2 time series (EGU 2024, SPIE 2026).
+###
