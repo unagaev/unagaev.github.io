@@ -40,10 +40,12 @@ solar, wind and hydro energy.
 **What I work with:** 
 - Python (GDAL, Rasterio, GeoPandas, Xarray)
 - PyTorch and scikit-learn
+- Sentinel-1/2, Landsat, PlanetScope, WorldView, LiDAR and UAV data, and AWS
 - QGIS, ArcGIS and PostgreSQL/PostGIS
-- STAC,
-- Sentinel-1/2, Landsat, PlanetScope, WorldView, LiDAR and UAV data, and AWS.
-- LLM-orchestrated workflows (RAG, agents, tool calling) for geospatial data.
+- LLM-orchestrated workflows (RAG, agents, tool calling) for geospatial data
+- STAC
+
+
 
 **Right now** I'm developing [Data Planeta](https://dataplaneta.com/about), a geospatial data discovery platform, along with
 open research projects such as [LAVEO](/projects/laveo/) for lavender field mapping from Sentinel-2 imagery.
