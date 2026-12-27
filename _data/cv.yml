@@ -94,6 +94,13 @@ cv:
         highlights:
           - Digitized and updated topographic maps and plans (Panorama, AutoCAD, ArcGIS).
 
+    Membership:
+      - company: Russian Geographical Society
+        position: Ordinary member
+        start_date: 2010-01-01
+        highlights:
+          - Member no. 11058-7.
+    
     Education:
       - institution: St. Petersburg State University
         location: St. Petersburg, Russia
@@ -152,9 +159,4 @@ cv:
         issuer: St. Petersburg, Russia
         icon: fa-solid fa-certificate
 
-    Membership:
-      - company: Russian Geographical Society
-        position: Ordinary member
-        start_date: 2010-01-01
-        highlights:
-          - Member no. 11058-7.
+    
