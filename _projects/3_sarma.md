@@ -2,7 +2,7 @@
 layout: page
 title: SARMA AI
 description: Geospatial environmental intelligence assistant with RAG and AI agents
-img: assets/img/projects/sarma.png
+img: assets/img/projects/sarma.PNG
 importance: 3
 category: personal
 github: https://github.com/unagaev/sarma-ai
