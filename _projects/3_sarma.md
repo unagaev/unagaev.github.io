@@ -12,7 +12,7 @@ github: https://github.com/unagaev/sarma-ai
 agents and spatial analytics so users can explore environmental documents, satellite information and geospatial datasets
 through natural language.
 
-{% include figure.liquid loading="eager" path="assets/img/projects/sarma.png" title="Sarma AI interface" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="eager" path="assets/img/projects/sarma.PNG" title="Sarma AI interface" class="img-fluid rounded z-depth-1" %}
 
 **Stack:** Python, LangChain / LangGraph, LLMs, vector search, geospatial libraries.
 
