@@ -24,7 +24,7 @@ latest_posts:
   enabled: false
 ---
 
-I'm a geospatial AI and data engineer with more than 15 years of experience turning satellite, field and GIS data into
+I'm a geospatial AI and data engineer with 20 years of experience turning satellite, field and GIS data into
 maps, models and data products for agriculture, the environment and infrastructure.
 
 Since March 2026 I have been working as an independent researcher on my own geospatial AI projects. From 2019 to 2026 I worked at [Deep Planet](https://www.deepplanet.ai/), first as GIS Consultant and then as **Head of
