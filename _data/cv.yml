@@ -132,10 +132,10 @@ cv:
         keywords: "QGIS, ArcGIS Pro / Online / Enterprise, Survey123, SNAP, ERDAS, GeoServer, FME, STAC API, OGC WMS/WFS/WCS"
       - name: Remote sensing & EO
         icon: fa-solid fa-satellite
-        keywords: "Sentinel-1/2, Landsat 8/9, PlanetScope, WorldView, Pleiades, UAV, LiDAR, hyperspectral (PRISMA), ECOSTRESS, ERA5"
+        keywords: "Sentinel-1/2, Landsat 8/9, MODIS, PlanetScope, WorldView, Pleiades, UAV, LiDAR, hyperspectral (PRISMA), ECOSTRESS, ERA5"
       - name: Cloud & tools
         icon: fa-solid fa-cloud
-        keywords: "AWS (S3, EC2, Lambda), Docker, Git, GitHub, Jira, Confluence"
+        keywords: "AWS (S3, EC2, Lambda), Dagster, Docker, Git, GitHub, Jira, Confluence"
 
     Languages:
       - name: English
@@ -152,7 +152,7 @@ cv:
         icon: fa-solid fa-certificate
       - name: Python for Geospatial Data Analysis
         date: 2019-01-01
-        issuer: Cardiff
+        issuer: Cardiff, UK
         icon: fa-solid fa-certificate
       - name: ESRI ArcGIS Course
         date: 2012-01-01
