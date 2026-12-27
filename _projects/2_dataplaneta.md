@@ -10,7 +10,7 @@ category: personal
 [**Data Planeta**](https://dataplaneta.com) is a geospatial data discovery platform that aggregates open and
 proprietary geodata in one place, so analysts can find the datasets they need faster.
 
-{% include figure.liquid loading="eager" path="assets/img/projects/DataPlaneta.png" title="Data Planeta" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="eager" path="assets/img/projects/DataPlaneta.PNG" title="Data Planeta" class="img-fluid rounded z-depth-1" %}
 
 The roadmap moves toward Earth-observation-based analytics for **sustainability, agriculture, the energy transition and
 climate risk**, with LLM-orchestrated workflows (retrieval-augmented generation and tool calling) that let users search
